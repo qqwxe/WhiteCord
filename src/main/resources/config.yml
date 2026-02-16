@@ -1,0 +1,18 @@
+discord:
+  bot_token: ""
+  guild_id: ""
+  channel_id: ""
+  invite_url: "https://discord.gg/your-invite"
+
+localization:
+  default_language: "en"
+  fallback_language: "en"
+  auto_detect_minecraft_locale: true
+  auto_detect_discord_locale: true
+
+advanced:
+  code_ttl_minutes: 10
+  moderation_enabled: false
+  auto_role_id: ""
+  allowed_commands_before_auth:
+    - "/da"

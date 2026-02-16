@@ -1,0 +1,70 @@
+player:
+  title: "CONNECTE-TOI VIA DISCORD"
+  subtitle: "Ouvre Discord et complete le questionnaire"
+  actionbar: "Lien: {invite_url} | Code: {code}"
+  chat: "Ouvre Discord -> appuie sur QUESTIONNAIRE -> remplis le formulaire -> appuie sur ✅"
+  code_expired: "Ton code a expire. Nouveau code: {code}"
+  command_blocked: "Termine d'abord l'autorisation Discord. Code: {code}"
+  access_granted: "Acces confirme via Discord. Bienvenue, {nick}!"
+
+command:
+  usage_root: "Utilisation: /da <reload|status|unlink>"
+  usage_status: "Utilisation: /da status <nick>"
+  usage_unlink: "Utilisation: /da unlink <nick>"
+  reload_ok: "Configuration DiscordAuth rechargee, redemarrage du bot en cours."
+  status_not_found: "Aucun lien trouve pour {nick}."
+  status_nick: "Pseudo: {nick}"
+  status_uuid: "UUID: {uuid}"
+  status_discord_id: "ID Discord: {discord_id}"
+  status_state: "Statut: {state}"
+  status_when: "Date: {time}"
+  unlink_ok: "Le lien de {nick} a ete reinitialise."
+  unlink_not_found: "Aucun lien trouve pour {nick}."
+
+discord:
+  panel: "Appuie sur le bouton ci-dessous pour remplir le questionnaire et obtenir l'acces au serveur."
+  confirm_prompt: "Bro, appuie sur ✅ et tu pourras entrer"
+
+  button:
+    survey: "📝 QUESTIONNAIRE"
+    confirm: "✅ Confirmer"
+    cancel: "❌ Annuler"
+
+  modal:
+    title: "Questionnaire d'acces"
+    code:
+      label: "Code d'entree du serveur"
+      placeholder: "Entre le code depuis Minecraft"
+    why:
+      label: "Pourquoi toi?"
+    plans:
+      label: "Que vas-tu faire sur le serveur?"
+    nick:
+      label: "Ton pseudo"
+      placeholder: "Tu peux laisser vide"
+    extra:
+      label: "Informations supplementaires"
+
+  reply:
+    approved: "Fait: {nick} a ete ajoute a la whitelist et peut rejoindre le serveur."
+    pending: "Ta demande a ete envoyee a la moderation. Attends une decision."
+    code_not_found: "Code introuvable. Va sur Minecraft et recupere un nouveau code."
+    code_expired: "Le code a expire ou a deja ete utilise. Recupere un nouveau code sur le serveur."
+    survey_missing: "Remplis d'abord le questionnaire avec le bouton QUESTIONNAIRE."
+    cancelled: "Annule. Tu peux refaire le questionnaire a tout moment."
+    required_fields: "Merci de remplir tous les champs obligatoires."
+    form_code_not_found: "Code introuvable. Verifie le code depuis Minecraft."
+    form_code_expired: "Le code a expire ou a deja ete utilise. Recupere un nouveau code sur le serveur."
+    no_permission: "Permissions insuffisantes. ADMINISTRATOR requis."
+    slash_usage: "Utilise /da post ou /da reset <user>."
+    posting: "Actualisation du panneau QUESTIONNAIRE."
+    reset_usage: "Indique un utilisateur: /da reset <user>"
+    reset_ok: "Le lien de l'utilisateur a ete reinitialise."
+    reset_not_found: "Aucun lien trouve pour cet utilisateur."
+    unknown_command: "Commande inconnue."
+
+  slash:
+    root_desc: "Commandes admin DiscordAuth"
+    post_desc: "Republier ou actualiser le panneau de questionnaire"
+    reset_desc: "Reinitialiser le lien Discord <-> Minecraft"
+    reset_user_desc: "Utilisateur Discord a reinitialiser"

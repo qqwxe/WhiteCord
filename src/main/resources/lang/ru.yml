@@ -1,0 +1,70 @@
+player:
+  title: "ВОЙДИТЕ ЧЕРЕЗ DISCORD"
+  subtitle: "Откройте Discord и пройдите опрос"
+  actionbar: "Ссылка: {invite_url} | Код: {code}"
+  chat: "Зайди в Discord -> нажми ОПРОС -> заполни форму -> нажми ✅"
+  code_expired: "Код истек. Новый код: {code}"
+  command_blocked: "Сначала пройдите авторизацию через Discord. Код: {code}"
+  access_granted: "Доступ подтвержден через Discord. Добро пожаловать, {nick}!"
+
+command:
+  usage_root: "Использование: /da <reload|status|unlink>"
+  usage_status: "Использование: /da status <nick>"
+  usage_unlink: "Использование: /da unlink <nick>"
+  reload_ok: "Конфиг DiscordAuth перезагружен, бот перезапускается."
+  status_not_found: "Привязка для {nick} не найдена."
+  status_nick: "Ник: {nick}"
+  status_uuid: "UUID: {uuid}"
+  status_discord_id: "Discord ID: {discord_id}"
+  status_state: "Статус: {state}"
+  status_when: "Когда: {time}"
+  unlink_ok: "Привязка для {nick} сброшена."
+  unlink_not_found: "Привязка для {nick} не найдена."
+
+discord:
+  panel: "Нажми кнопку ниже, чтобы пройти опрос и получить доступ к серверу."
+  confirm_prompt: "Браток, нажми ✅ — и тогда зайдешь"
+
+  button:
+    survey: "📝 ОПРОС"
+    confirm: "✅ Подтвердить"
+    cancel: "❌ Отмена"
+
+  modal:
+    title: "Опрос доступа"
+    code:
+      label: "Код входа с сервера"
+      placeholder: "Введите код из Minecraft"
+    why:
+      label: "Почему именно вы?"
+    plans:
+      label: "Что будете делать на сервере?"
+    nick:
+      label: "Ваш ник"
+      placeholder: "Можно оставить пустым"
+    extra:
+      label: "Дополнительно"
+
+  reply:
+    approved: "Готово: {nick} добавлен в whitelist и может зайти на сервер."
+    pending: "Заявка отправлена в модерацию. Ожидайте решения."
+    code_not_found: "Код не найден. Зайдите в Minecraft и получите новый."
+    code_expired: "Код просрочен или уже использован. Получите новый код на сервере."
+    survey_missing: "Сначала заполните форму через кнопку ОПРОС."
+    cancelled: "Отмена. Можно пройти опрос снова в любой момент."
+    required_fields: "Заполните обязательные поля формы."
+    form_code_not_found: "Код не найден. Проверьте код из Minecraft."
+    form_code_expired: "Код просрочен или уже использован. Получите новый код на сервере."
+    no_permission: "Недостаточно прав. Нужен ADMINISTRATOR."
+    slash_usage: "Используйте /da post или /da reset <user>."
+    posting: "Обновляю сообщение с кнопкой ОПРОС."
+    reset_usage: "Укажите пользователя: /da reset <user>"
+    reset_ok: "Привязка пользователя сброшена."
+    reset_not_found: "Привязка для этого пользователя не найдена."
+    unknown_command: "Неизвестная команда."
+
+  slash:
+    root_desc: "Админ-команды DiscordAuth"
+    post_desc: "Перепостить или обновить панель опроса"
+    reset_desc: "Сбросить привязку Discord <-> Minecraft"
+    reset_user_desc: "Пользователь Discord для сброса"

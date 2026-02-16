@@ -1,0 +1,70 @@
+player:
+  title: "LOG IN VIA DISCORD"
+  subtitle: "Open Discord and complete the survey"
+  actionbar: "Link: {invite_url} | Code: {code}"
+  chat: "Open Discord -> press SURVEY -> fill out the form -> press ✅"
+  code_expired: "Your code expired. New code: {code}"
+  command_blocked: "Complete Discord authorization first. Code: {code}"
+  access_granted: "Access confirmed via Discord. Welcome, {nick}!"
+
+command:
+  usage_root: "Usage: /da <reload|status|unlink>"
+  usage_status: "Usage: /da status <nick>"
+  usage_unlink: "Usage: /da unlink <nick>"
+  reload_ok: "DiscordAuth config reloaded, bot restart started."
+  status_not_found: "No link found for {nick}."
+  status_nick: "Nick: {nick}"
+  status_uuid: "UUID: {uuid}"
+  status_discord_id: "Discord ID: {discord_id}"
+  status_state: "Status: {state}"
+  status_when: "When: {time}"
+  unlink_ok: "Link for {nick} has been reset."
+  unlink_not_found: "No link found for {nick}."
+
+discord:
+  panel: "Press the button below to complete the survey and get access to the server."
+  confirm_prompt: "Bro, press ✅ and then you'll be able to join"
+
+  button:
+    survey: "📝 SURVEY"
+    confirm: "✅ Confirm"
+    cancel: "❌ Cancel"
+
+  modal:
+    title: "Access Survey"
+    code:
+      label: "Server login code"
+      placeholder: "Enter the code from Minecraft"
+    why:
+      label: "Why should we choose you?"
+    plans:
+      label: "What will you do on the server?"
+    nick:
+      label: "Your nickname"
+      placeholder: "You can leave it blank"
+    extra:
+      label: "Additional info"
+
+  reply:
+    approved: "Done: {nick} was added to whitelist and can join the server."
+    pending: "Your request was sent to moderation. Please wait for a decision."
+    code_not_found: "Code not found. Join Minecraft and request a new code."
+    code_expired: "Code is expired or already used. Get a new code on the server."
+    survey_missing: "Fill out the survey first using the SURVEY button."
+    cancelled: "Cancelled. You can submit the survey again anytime."
+    required_fields: "Please fill all required fields."
+    form_code_not_found: "Code not found. Check the code from Minecraft."
+    form_code_expired: "Code is expired or already used. Get a new code on the server."
+    no_permission: "Insufficient permissions. ADMINISTRATOR required."
+    slash_usage: "Use /da post or /da reset <user>."
+    posting: "Refreshing the SURVEY panel message."
+    reset_usage: "Specify a user: /da reset <user>"
+    reset_ok: "User link has been reset."
+    reset_not_found: "No link found for this user."
+    unknown_command: "Unknown command."
+
+  slash:
+    root_desc: "DiscordAuth admin commands"
+    post_desc: "Repost or refresh the survey panel"
+    reset_desc: "Reset Discord <-> Minecraft link"
+    reset_user_desc: "Discord user to reset"

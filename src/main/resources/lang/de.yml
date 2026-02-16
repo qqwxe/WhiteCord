@@ -1,0 +1,70 @@
+player:
+  title: "MELDE DICH UBER DISCORD AN"
+  subtitle: "Offne Discord und fulle die Umfrage aus"
+  actionbar: "Link: {invite_url} | Code: {code}"
+  chat: "Offne Discord -> drucke UMFRAGE -> Formular ausfullen -> ✅ drucken"
+  code_expired: "Dein Code ist abgelaufen. Neuer Code: {code}"
+  command_blocked: "Bitte zuerst Discord-Autorisierung abschliessen. Code: {code}"
+  access_granted: "Zugang uber Discord bestatigt. Willkommen, {nick}!"
+
+command:
+  usage_root: "Verwendung: /da <reload|status|unlink>"
+  usage_status: "Verwendung: /da status <nick>"
+  usage_unlink: "Verwendung: /da unlink <nick>"
+  reload_ok: "DiscordAuth-Konfiguration neu geladen, Bot wird neu gestartet."
+  status_not_found: "Keine Verknupfung fur {nick} gefunden."
+  status_nick: "Nick: {nick}"
+  status_uuid: "UUID: {uuid}"
+  status_discord_id: "Discord-ID: {discord_id}"
+  status_state: "Status: {state}"
+  status_when: "Zeit: {time}"
+  unlink_ok: "Verknupfung fur {nick} wurde zuruckgesetzt."
+  unlink_not_found: "Keine Verknupfung fur {nick} gefunden."
+
+discord:
+  panel: "Drucke den Button unten, um die Umfrage auszufullen und Serverzugang zu erhalten."
+  confirm_prompt: "Bro, drucke ✅ und dann kannst du rein"
+
+  button:
+    survey: "📝 UMFRAGE"
+    confirm: "✅ Bestatigen"
+    cancel: "❌ Abbrechen"
+
+  modal:
+    title: "Zugangs-Umfrage"
+    code:
+      label: "Server-Zugangscode"
+      placeholder: "Code aus Minecraft eingeben"
+    why:
+      label: "Warum sollten wir dich wahlen?"
+    plans:
+      label: "Was wirst du auf dem Server machen?"
+    nick:
+      label: "Dein Nickname"
+      placeholder: "Kann leer bleiben"
+    extra:
+      label: "Zusatzliche Infos"
+
+  reply:
+    approved: "Fertig: {nick} wurde zur Whitelist hinzugefugt und kann beitreten."
+    pending: "Dein Antrag wurde zur Moderation gesendet. Bitte warte auf eine Entscheidung."
+    code_not_found: "Code nicht gefunden. Gehe in Minecraft und hole einen neuen Code."
+    code_expired: "Code ist abgelaufen oder bereits verwendet. Hole einen neuen Code auf dem Server."
+    survey_missing: "Bitte zuerst die Umfrage uber den UMFRAGE-Button ausfullen."
+    cancelled: "Abgebrochen. Du kannst die Umfrage jederzeit erneut senden."
+    required_fields: "Bitte alle Pflichtfelder ausfullen."
+    form_code_not_found: "Code nicht gefunden. Prufe den Code aus Minecraft."
+    form_code_expired: "Code ist abgelaufen oder bereits verwendet. Hole einen neuen Code auf dem Server."
+    no_permission: "Unzureichende Rechte. ADMINISTRATOR erforderlich."
+    slash_usage: "Verwende /da post oder /da reset <user>."
+    posting: "UMFRAGE-Panel wird aktualisiert."
+    reset_usage: "Benutzer angeben: /da reset <user>"
+    reset_ok: "Benutzerverknupfung wurde zuruckgesetzt."
+    reset_not_found: "Keine Verknupfung fur diesen Benutzer gefunden."
+    unknown_command: "Unbekannter Befehl."
+
+  slash:
+    root_desc: "DiscordAuth-Adminbefehle"
+    post_desc: "Umfrage-Panel neu posten oder aktualisieren"
+    reset_desc: "Discord <-> Minecraft-Verknupfung zurucksetzen"
+    reset_user_desc: "Discord-Benutzer zum Zurucksetzen"

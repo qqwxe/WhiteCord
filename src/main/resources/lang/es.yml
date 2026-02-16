@@ -1,0 +1,70 @@
+player:
+  title: "INICIA SESION CON DISCORD"
+  subtitle: "Abre Discord y completa la encuesta"
+  actionbar: "Enlace: {invite_url} | Codigo: {code}"
+  chat: "Abre Discord -> pulsa ENCUESTA -> completa el formulario -> pulsa ✅"
+  code_expired: "Tu codigo expiro. Nuevo codigo: {code}"
+  command_blocked: "Primero completa la autorizacion por Discord. Codigo: {code}"
+  access_granted: "Acceso confirmado por Discord. Bienvenido, {nick}!"
+
+command:
+  usage_root: "Uso: /da <reload|status|unlink>"
+  usage_status: "Uso: /da status <nick>"
+  usage_unlink: "Uso: /da unlink <nick>"
+  reload_ok: "Configuracion de DiscordAuth recargada, reiniciando bot."
+  status_not_found: "No se encontro enlace para {nick}."
+  status_nick: "Nick: {nick}"
+  status_uuid: "UUID: {uuid}"
+  status_discord_id: "Discord ID: {discord_id}"
+  status_state: "Estado: {state}"
+  status_when: "Cuando: {time}"
+  unlink_ok: "Se reinicio el enlace de {nick}."
+  unlink_not_found: "No se encontro enlace para {nick}."
+
+discord:
+  panel: "Pulsa el boton de abajo para completar la encuesta y obtener acceso al servidor."
+  confirm_prompt: "Bro, pulsa ✅ y entonces podras entrar"
+
+  button:
+    survey: "📝 ENCUESTA"
+    confirm: "✅ Confirmar"
+    cancel: "❌ Cancelar"
+
+  modal:
+    title: "Encuesta de acceso"
+    code:
+      label: "Codigo de acceso del servidor"
+      placeholder: "Introduce el codigo de Minecraft"
+    why:
+      label: "Por que deberiamos elegirte?"
+    plans:
+      label: "Que haras en el servidor?"
+    nick:
+      label: "Tu nick"
+      placeholder: "Puedes dejarlo vacio"
+    extra:
+      label: "Informacion adicional"
+
+  reply:
+    approved: "Listo: {nick} fue agregado a la whitelist y ya puede entrar."
+    pending: "Tu solicitud fue enviada a moderacion. Espera una decision."
+    code_not_found: "No se encontro el codigo. Entra a Minecraft y pide uno nuevo."
+    code_expired: "El codigo expiro o ya fue usado. Consigue uno nuevo en el servidor."
+    survey_missing: "Primero completa la encuesta usando el boton ENCUESTA."
+    cancelled: "Cancelado. Puedes enviar la encuesta otra vez cuando quieras."
+    required_fields: "Completa todos los campos obligatorios."
+    form_code_not_found: "No se encontro el codigo. Revisa el codigo de Minecraft."
+    form_code_expired: "El codigo expiro o ya fue usado. Consigue uno nuevo en el servidor."
+    no_permission: "Permisos insuficientes. Se requiere ADMINISTRATOR."
+    slash_usage: "Usa /da post o /da reset <user>."
+    posting: "Actualizando el panel de ENCUESTA."
+    reset_usage: "Indica un usuario: /da reset <user>"
+    reset_ok: "El enlace del usuario fue reiniciado."
+    reset_not_found: "No se encontro enlace para este usuario."
+    unknown_command: "Comando desconocido."
+
+  slash:
+    root_desc: "Comandos admin de DiscordAuth"
+    post_desc: "Republicar o actualizar el panel de encuesta"
+    reset_desc: "Reiniciar enlace Discord <-> Minecraft"
+    reset_user_desc: "Usuario de Discord para reiniciar"

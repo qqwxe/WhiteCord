@@ -1,0 +1,70 @@
+player:
+  title: "ENTRE PELO DISCORD"
+  subtitle: "Abra o Discord e complete o formulario"
+  actionbar: "Link: {invite_url} | Codigo: {code}"
+  chat: "Abra o Discord -> clique em FORMULARIO -> preencha -> clique em ✅"
+  code_expired: "Seu codigo expirou. Novo codigo: {code}"
+  command_blocked: "Primeiro conclua a autorizacao pelo Discord. Codigo: {code}"
+  access_granted: "Acesso confirmado pelo Discord. Bem-vindo, {nick}!"
+
+command:
+  usage_root: "Uso: /da <reload|status|unlink>"
+  usage_status: "Uso: /da status <nick>"
+  usage_unlink: "Uso: /da unlink <nick>"
+  reload_ok: "Configuracao do DiscordAuth recarregada, reiniciando o bot."
+  status_not_found: "Nenhum vinculo encontrado para {nick}."
+  status_nick: "Nick: {nick}"
+  status_uuid: "UUID: {uuid}"
+  status_discord_id: "Discord ID: {discord_id}"
+  status_state: "Status: {state}"
+  status_when: "Quando: {time}"
+  unlink_ok: "Vinculo de {nick} foi resetado."
+  unlink_not_found: "Nenhum vinculo encontrado para {nick}."
+
+discord:
+  panel: "Clique no botao abaixo para preencher o formulario e obter acesso ao servidor."
+  confirm_prompt: "Mano, clica no ✅ e ai voce entra"
+
+  button:
+    survey: "📝 FORMULARIO"
+    confirm: "✅ Confirmar"
+    cancel: "❌ Cancelar"
+
+  modal:
+    title: "Formulario de acesso"
+    code:
+      label: "Codigo de entrada do servidor"
+      placeholder: "Digite o codigo do Minecraft"
+    why:
+      label: "Por que devemos escolher voce?"
+    plans:
+      label: "O que voce vai fazer no servidor?"
+    nick:
+      label: "Seu nick"
+      placeholder: "Pode deixar em branco"
+    extra:
+      label: "Informacoes adicionais"
+
+  reply:
+    approved: "Pronto: {nick} foi adicionado na whitelist e ja pode entrar."
+    pending: "Sua solicitacao foi enviada para moderacao. Aguarde a decisao."
+    code_not_found: "Codigo nao encontrado. Entre no Minecraft e pegue um novo codigo."
+    code_expired: "Codigo expirado ou ja usado. Pegue um novo codigo no servidor."
+    survey_missing: "Primeiro preencha o formulario usando o botao FORMULARIO."
+    cancelled: "Cancelado. Voce pode enviar o formulario novamente a qualquer momento."
+    required_fields: "Preencha todos os campos obrigatorios."
+    form_code_not_found: "Codigo nao encontrado. Verifique o codigo do Minecraft."
+    form_code_expired: "Codigo expirado ou ja usado. Pegue um novo codigo no servidor."
+    no_permission: "Permissao insuficiente. Requer ADMINISTRATOR."
+    slash_usage: "Use /da post ou /da reset <user>."
+    posting: "Atualizando a mensagem do painel FORMULARIO."
+    reset_usage: "Informe um usuario: /da reset <user>"
+    reset_ok: "Vinculo do usuario foi resetado."
+    reset_not_found: "Nenhum vinculo encontrado para este usuario."
+    unknown_command: "Comando desconhecido."
+
+  slash:
+    root_desc: "Comandos admin do DiscordAuth"
+    post_desc: "Repostar ou atualizar o painel de formulario"
+    reset_desc: "Resetar vinculo Discord <-> Minecraft"
+    reset_user_desc: "Usuario do Discord para resetar"
