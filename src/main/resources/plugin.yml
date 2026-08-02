@@ -1,7 +1,7 @@
 ﻿name: DiscordAuth
-version: 1.0.0
+version: 1.1.0
 main: com.ultra.discordauth.DiscordAuthPlugin
-api-version: '1.21'
+api-version: '1.19'
 authors: [ultra]
 description: Plug'n'play Discord auth + whitelist for Paper
 commands:

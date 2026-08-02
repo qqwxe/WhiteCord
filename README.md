@@ -1,4 +1,4 @@
-﻿# DiscordAuth (Paper 1.21.1)
+﻿# DiscordAuth (Paper/Purpur/Spigot 1.19 – 26.2)
 
 Plug'n'play плагин для входа через Discord с встроенным ботом (один `.jar`).
 
